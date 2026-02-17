@@ -1,0 +1,7 @@
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\bin\Debug\Telefon_Kaigorodov.exe.config
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\bin\Debug\Telefon_Kaigorodov.exe
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\bin\Debug\Telefon_Kaigorodov.pdb
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\obj\Debug\Telefon_Kaigorodov.csproj.AssemblyReference.cache
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\obj\Debug\Telefon_Kaigorodov.csproj.CoreCompileInputs.cache
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\obj\Debug\Telefon_Kaigorodov.exe
+C:\Users\exc\Desktop\Telefon_Kaigorodov\Telefon_Kaigorodov\obj\Debug\Telefon_Kaigorodov.pdb
